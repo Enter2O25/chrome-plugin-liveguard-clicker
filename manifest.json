@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "直播弹窗自动确认",
+  "version": "1.0.0",
+  "description": "在直播页面出现确认类弹窗时自动点击确认按钮，适合无人值守播放场景。",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true,
+      "match_about_blank": true
+    }
+  ]
+}
