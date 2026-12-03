@@ -7,7 +7,7 @@
 1. 打开 Chrome，进入 `chrome://extensions/`。
 2. 打开右上角“开发者模式”。
 3. 点击“加载已解压的扩展程序”。
-4. 选择本目录：`/Users/liujinglong/my/project/chrom-plugin`。
+4. 选择本目录：`/Users/liujinglong/my/project/chrom-plugin/live-dialog-auto-confirm`。
 
 ## 配置
 
